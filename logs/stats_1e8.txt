@@ -1,0 +1,18 @@
+G(10)=7
+G(100)=37
+G(1000)=145
+G(10000)=2641
+G(100000)=20128
+G(1000000)=138902
+G(10000000)=615233
+G(100000000)=10323214
+N=100000000
+primes_scanned_k_ge_19=365522
+zero_pairs=3342
+bad_intervals_before_merge=3610
+G(N)=10323214
+good_intervals=409
+longest_good=[54056489,54294791] length=238303
+longest_bad_within=[56896849,78489877] length=21593029
+last_good=85817885
+sieve_seconds=1.011 total_seconds=1.908

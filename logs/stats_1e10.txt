@@ -1,0 +1,10 @@
+N=10000000000
+primes_scanned_k_ge_19=27667051
+zero_pairs=27033
+bad_intervals_before_merge=28029
+G(N)=421152353
+good_intervals=1761
+longest_good=[6146739131,6150301056] length=3561926
+longest_bad_within=[6562483668,10000000000] length=3437516333
+last_good=6562483667
+sieve_seconds=117.128 total_seconds=117.134

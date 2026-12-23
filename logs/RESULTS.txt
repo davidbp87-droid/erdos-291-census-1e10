@@ -1,0 +1,7 @@
+Erdos #291 census, 2026-12-24, single thread, nice -n 10
+Pilot N=10^8: G=10323214, byte-mask SHA-256 da51cc67e4c6912abe8a825998bb92d6403ce07721a290b54a2146ff3f7e73e3 (matches July 2026 published digest)
+N=10^9: G=80019593, good_intervals=963, longest_good=[610534681,611651488] length=1116808, last_good=641018986, zero_pairs=9436; alt implementation byte-identical intervals
+N=10^10: G=421152353, good_intervals=1761, longest_good=[6146739131,6150301056] length=3561926, last_good=6562483667, zero_pairs=27033, bad_intervals_before_merge=28029, sieve_seconds=117.128 under shared load
+intervals_1e10.txt SHA-256 3597d0e9b30c68c454562c2b96666565799e3eee07e731115f16e30beaa16c1c
+intervals_1e9.txt SHA-256 9d9750f0ded838349c5c3ad9e2addd2932f722e9417e46992cfd7f5cc63a5de2
+Clean-copy ./run.sh: RUN.SH OK (53s under load)
