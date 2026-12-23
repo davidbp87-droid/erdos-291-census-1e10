@@ -37,7 +37,7 @@ proves the bad set has upper density 1 unconditionally; it does not
 resolve infinitude and has no census beyond $10^5$. Searches on
 2026-12-24 found no census beyond the July 2026 $10^8$.
 
-**Repository.** REPO_URL_PLACEHOLDER (code, interval lists, logs,
+**Repository.** https://github.com/davidbp87-droid/erdos-291-census-1e10 (code, interval lists, logs,
 README, reproduction script `./run.sh`).
 
 **Authorship / AI disclosure.** Signed David Balsa
